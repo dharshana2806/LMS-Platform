@@ -1,33 +1,56 @@
- LMS Platform – Learning Management System
+# RISE 4.0 Project Submission
 
-A full‑stack Learning Management System built with the MERN stack (MongoDB, Express, React, Node.js).  
-It allows students to enroll in courses, track their progress, and instructors to create and manage courses.
+## 👩‍💻 Intern Details
+- Name: Dharshana S  
+- Intern ID: TS-RISE-FSD-2603722  
 
-Features:
+---
 
-**User Authentication** – Register/Login with JWT, role‑based access (Student/Instructor)
- **Course Management** – Instructors can create, update, delete courses with lessons
-**Enrollment** – Students can enroll in courses
-**Progress Tracking** – Mark lessons as complete, see overall progress percentage
-**Dashboard** – Statistics (enrolled courses, completed, in‑progress) and recent courses
-**Search & Filters** – Search courses by title/description, filter by category and level
-**Responsive Design** – Mobile‑friendly interface using custom CSS (no Tailwind)
+## 📌 Project Title
+**LMS Platform – Learning Management System**
 
- Tech Stack:
+---
 
-**Frontend**: React, React Router, Axios, Lucide Icons
-**Backend**: Node.js, Express.js, MongoDB (Mongoose), JWT, bcryptjs
-**Tools**: Git, npm, nodemon
+## 📖 Description
+A full-stack Learning Management System built using the MERN stack (MongoDB, Express, React, Node.js).  
 
- Prerequisites:
+It allows:
+- Students to enroll in courses and track their progress  
+- Instructors to create and manage courses  
 
-- Node.js (v16 or later)
-- MongoDB (local or Atlas)
-- Git
+---
 
-Installation
+## 🚀 Features
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/dharshana2806/LMS-Platform.git
-   cd LMS-Platform
+- 🔐 **User Authentication** – Register/Login with JWT, role-based access (Student/Instructor)  
+- 📚 **Course Management** – Create, update, and delete courses with lessons  
+- 🎓 **Enrollment** – Students can enroll in courses  
+- 📊 **Progress Tracking** – Track lesson completion and overall progress  
+- 📈 **Dashboard** – View enrolled, completed, and in-progress courses  
+- 🔍 **Search & Filters** – Search by title/description, filter by category/level  
+- 📱 **Responsive Design** – Mobile-friendly UI using custom CSS  
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend**: React, React Router, Axios, Lucide Icons  
+- **Backend**: Node.js, Express.js, MongoDB (Mongoose), JWT, bcryptjs  
+- **Tools**: Git, npm, nodemon  
+
+---
+
+## ⚙️ Prerequisites
+
+- Node.js (v16 or later)  
+- MongoDB (local or Atlas)  
+- Git  
+
+---
+
+## 💻 Installation
+
+```bash
+git clone https://github.com/dharshana2806/LMS-Platform.git
+cd LMS-Platform
+npm install
